@@ -91,8 +91,8 @@ const App: React.FC = () => {
           </div>
         </div>
 
-        {/* Video Section */}
-        <section id="video" className="mt-24 lg:mt-48 max-w-6xl mx-auto scroll-mt-24">
+        {/* Video Section - Reduced top margin from mt-24 lg:mt-48 to mt-12 lg:mt-24 */}
+        <section id="video" className="mt-12 lg:mt-24 max-w-6xl mx-auto scroll-mt-24">
           <div className="flex flex-col items-center mb-12">
             <div className="h-px w-24 bg-red-600 mb-6"></div>
             <h2 className="font-oswald text-4xl lg:text-5xl uppercase tracking-tighter text-center">
@@ -136,7 +136,7 @@ const App: React.FC = () => {
           <div className="max-w-6xl mx-auto px-4 mb-20 overflow-x-hidden flex flex-col items-center">
             
             {/* Cinematic Band Image */}
-            <div className="mb-16 relative group w-full max-w-xl px-4">
+            <div className="mb-16 relative group w-full max-xl px-4">
               <div className="absolute -inset-1 bg-red-600/10 rounded-2xl blur group-hover:bg-red-600/25 transition-all duration-1000"></div>
               <div className="relative overflow-hidden rounded-2xl border border-zinc-800 shadow-2xl">
                  <img 
