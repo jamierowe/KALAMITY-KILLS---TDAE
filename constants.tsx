@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { 
   Music, 
@@ -18,37 +17,37 @@ export const STREAMING_LINKS = [
   {
     name: "Spotify",
     icon: <Play className="w-5 h-5" />,
-    url: "https://open.spotify.com/artist/4X9y0Z1eY8v8v8v8v8v8v8", 
+    url: "https://open.spotify.com/album/1NfqcbyGCV4t7MGfJPgKNs?si=BDVKsnnKTwmBG4obTEP20g", 
     color: "hover:bg-[#1DB954]"
   },
   {
     name: "Apple Music",
     icon: <Apple className="w-5 h-5" />,
-    url: "#", 
+    url: "https://music.apple.com/us/album/these-days-are-evil-single/1874717018", 
     color: "hover:bg-[#FA243C]"
   },
   {
     name: "YouTube Music",
     icon: <Youtube className="w-5 h-5" />,
-    url: "#", 
+    url: "https://music.youtube.com/playlist?list=OLAK5uy_m4B9iWGsfg_2CCaX1uglcq5WTU2BJ8luU&si=NLFBJ2J9znowciI-", 
     color: "hover:bg-[#FF0000]"
   },
   {
     name: "iTunes",
     icon: <Music className="w-5 h-5" />,
-    url: "#", 
+    url: "https://music.apple.com/us/album/these-days-are-evil/1874717018?i=1874717020", 
     color: "hover:bg-[#A35DDB]"
   },
   {
     name: "Amazon Music",
     icon: <ShoppingBag className="w-5 h-5" />,
-    url: "#", 
+    url: "https://amazon.com/music/player/albums/B0GLKNWFFM?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_erncfheaaAN4Gny2xAwpSVWxn", 
     color: "hover:bg-[#00A8E1]"
   },
   {
     name: "Pandora",
     icon: <Disc className="w-5 h-5" />,
-    url: "#", 
+    url: "https://www.pandora.com/artist/kalamity-kills/these-days-are-evil/these-days-are-evil/TRtfPdjx9KpXtn9?part=ug-desktop&corr=172680502312981357", 
     color: "hover:bg-[#00A0EE]"
   }
 ];

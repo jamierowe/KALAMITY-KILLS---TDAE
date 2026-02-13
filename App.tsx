@@ -5,6 +5,19 @@ import { ShareButton } from './components/ShareButton';
 import { LyricsSection } from './components/LyricsSection';
 
 const App: React.FC = () => {
+  const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+    e.preventDefault();
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+      // Update URL hash without jumping
+      window.history.pushState(null, '', `#${id}`);
+    }
+  };
+
   return (
     <div className="min-h-screen bg-black text-zinc-100 selection:bg-red-900 selection:text-white overflow-x-hidden">
       {/* Background Glow Effect */}
@@ -32,6 +45,7 @@ const App: React.FC = () => {
             <a 
               key={item}
               href={`#${item.toLowerCase()}`}
+              onClick={(e) => scrollToSection(e, item.toLowerCase())}
               className="group relative text-[10px] md:text-xs font-black tracking-[0.3em] text-zinc-500 hover:text-zinc-100 transition-colors"
             >
               {item}
@@ -91,7 +105,7 @@ const App: React.FC = () => {
           </div>
         </div>
 
-        {/* Video Section - Reduced top margin from mt-24 lg:mt-48 to mt-12 lg:mt-24 */}
+        {/* Video Section */}
         <section id="video" className="mt-12 lg:mt-24 max-w-6xl mx-auto scroll-mt-24">
           <div className="flex flex-col items-center mb-12">
             <div className="h-px w-24 bg-red-600 mb-6"></div>
@@ -126,14 +140,9 @@ const App: React.FC = () => {
         {/* Lyrics Section */}
         <LyricsSection />
 
-        {/* Share Section */}
-        <div className="flex justify-center mt-12 mb-24">
-          <ShareButton />
-        </div>
-
-        {/* Footer */}
-        <footer className="mt-32 pb-20 border-t border-zinc-900 pt-20 text-center">
-          <div className="max-w-6xl mx-auto px-4 mb-20 overflow-x-hidden flex flex-col items-center">
+        {/* Footer - Reduced mt-32 to mt-12 and pt-20 to pt-10 to close space above band photo */}
+        <footer className="mt-12 pb-20 border-t border-zinc-900 pt-10 text-center">
+          <div className="max-w-6xl mx-auto px-4 mb-10 overflow-x-hidden flex flex-col items-center">
             
             {/* Cinematic Band Image */}
             <div className="mb-16 relative group w-full max-xl px-4">
@@ -152,7 +161,7 @@ const App: React.FC = () => {
               KALAMITY KILLS IS
             </p>
             
-            {/* Personnel List with Requested Structure */}
+            {/* Personnel List */}
             <div className="flex flex-col items-center justify-center gap-12 mb-20">
               {/* Primary Duo */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24">
@@ -166,7 +175,7 @@ const App: React.FC = () => {
                 </div>
               </div>
 
-              {/* Secondary Grouping with "with" separator */}
+              {/* Secondary Grouping */}
               <div className="flex flex-col items-center w-full">
                 <div className="flex items-center gap-4 w-full max-w-sm mb-10">
                   <div className="h-px flex-1 bg-gradient-to-r from-transparent to-zinc-800"></div>
@@ -201,6 +210,11 @@ const App: React.FC = () => {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Share Section at the bottom */}
+          <div className="flex justify-center mb-16">
+            <ShareButton />
           </div>
 
           <div className="h-px w-12 bg-zinc-800 mx-auto mb-12"></div>

@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { LYRICS, SONG_TITLE } from '../constants';
 
@@ -78,7 +77,7 @@ export const LyricsSection: React.FC = () => {
             <MusicIcon className="w-5 h-5 text-zinc-700 mb-2" />
             <p className="text-zinc-500 text-[11px] md:text-sm font-medium tracking-[0.15em] uppercase leading-loose text-center italic max-w-3xl">
               Words and Music by Rowe/Perrenot<br />
-              Produced by Jamey Perrenot. Mixed by Jamey Perrenot/Mark Lonsway. Mastered by Brad Blackwood (Euphonics)<br />
+              Produced by Jamey Perrenot. Mixed by Jamey Perrenot/Mark Lonsway Mastered by Brad Blackwood (Euphonics)<br />
               <span className="text-zinc-600 not-italic font-bold">
                 KALAMITY KILLS MUSIC (BMI) &bull; Jamey Perrenot Music (ASCAP)
               </span>
